@@ -1,0 +1,26 @@
+syntax = "v1"
+
+type ShowRequest {
+	ShortURL string `path:"shortUrl" json:"shortUrl"`
+}
+
+type ShowResponse {
+	LongURL string `json:"longUrl"`
+}
+
+type ConvertRequest {
+	LongURL string `json:"longUrl" path:"longUrl"`
+}
+
+type ConvertResponse {
+	ShortURL string `json:"shortUrl"`
+}
+
+service tinyUrl-api {
+	@handler ShowHandler
+	get /:shortUrl (ShowRequest) returns (ShowResponse)
+
+	@handler ConvertHandler
+	post /convert (ConvertRequest) returns (ConvertResponse)
+}
+

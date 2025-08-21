@@ -1,0 +1,18 @@
+Name: tinyUrl-api
+Host: 0.0.0.0
+Port: 8001
+
+MySQL:
+  DataSource: root:@tcp(localhost:3306)/tiny_url?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
+  MaxOpenConns: 100
+  MaxIdleConns: 50
+  MaxLifetime: "5m"
+
+# 打乱顺序更安全
+BaseString: sE5nLm9XxKpQrT3vZaPdWc8VbN7YqRf2jA1kHtGhLzUwIoJdCqF0eN
+
+# 短链接黑名单
+BlackList: ["fuck","stupid","version","convert","health","api"]
+
+# 短域名
+ShortDomain: http://bilibili.cn
