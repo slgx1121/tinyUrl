@@ -23,6 +23,15 @@ func NewServiceContext(c config.Config) *ServiceContext {
 	for _, v := range c.BlackList {
 		m[v] = struct{}{}
 	}
+	//初始化redis
+	//store, err := redis.NewRedis(c.CacheRedis[0].RedisConf, func(r *redis.Redis) {
+	//	r.Type = redis.NodeType // 节点类型
+	//})
+	//if err != nil {
+	//	logx.Error("Failed to initialize Redis: %v", err)
+	//	panic(err)
+	//}
+
 	return &ServiceContext{
 		Config:            c,
 		DB:                sqlx.NewMysql(c.MySQL.DataSource),

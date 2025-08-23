@@ -1,7 +1,7 @@
 syntax = "v1"
 
 type ShowRequest {
-	ShortURL string `path:"shortUrl" json:"shortUrl"`
+	ShortURL string `path:"shortUrl"`
 }
 
 type ShowResponse {

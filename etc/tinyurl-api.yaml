@@ -16,3 +16,7 @@ BlackList: ["fuck","stupid","version","convert","health","api"]
 
 # 短域名
 ShortDomain: http://bilibili.cn
+
+#缓存
+#CacheRedis:
+#  Host: 127.0.0.1:6379

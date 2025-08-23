@@ -11,4 +11,5 @@ type Config struct {
 	BaseString  string // base62指定的基础字符串
 	BlackList   []string
 	ShortDomain string
+	//CacheRedis  cache.CacheConf
 }

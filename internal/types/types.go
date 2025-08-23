@@ -4,7 +4,7 @@
 package types
 
 type ConvertRequest struct {
-	LongURL string `json:"longUrl"`
+	LongURL string `json:"longUrl" path:"longUrl"`
 }
 
 type ConvertResponse struct {
@@ -12,7 +12,7 @@ type ConvertResponse struct {
 }
 
 type ShowRequest struct {
-	ShortURL string `path:"shortUrl" json:"shortUrl"`
+	ShortURL string `path:"shortUrl"`
 }
 
 type ShowResponse struct {
